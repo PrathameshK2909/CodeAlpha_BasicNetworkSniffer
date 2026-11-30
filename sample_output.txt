@@ -1,0 +1,8 @@
+Synthetic demo (not a live capture)
+UDP   192.0.2.10:50000 -> 198.51.100.20:9000 | IP bytes=37 | payload bytes=9
+  payload preview: b'hello lab'
+TCP   192.0.2.10:50001 -> 198.51.100.20:8080 | IP bytes=52 | payload bytes=12
+  payload preview: b'demo message'
+ICMP  192.0.2.10 -> 198.51.100.20 | IP bytes=32 | payload bytes=4
+  payload preview: b'ping'
+Summary: ICMP=1, TCP=1, UDP=1

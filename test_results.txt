@@ -1,0 +1,8 @@
+test_bad_header (test_sniffer.PacketTests.test_bad_header) ... ok
+test_fragment (test_sniffer.PacketTests.test_fragment) ... ok
+test_protocols (test_sniffer.PacketTests.test_protocols) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
